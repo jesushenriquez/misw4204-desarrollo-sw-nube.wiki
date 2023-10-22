@@ -1,4 +1,4 @@
-**Postman - Backend REST + Procesamiento asíncrono**
+**API's en Postman**
 
 Para validar el funcionamiento de cada una de las API's le recomendamos validar la documentación que podrá encontrar al abrir el archivo adjunto, de igual manera podrá validar el funcionamiento de cada una a través de HTTP requests.
 
