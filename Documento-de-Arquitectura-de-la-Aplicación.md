@@ -1,3 +1,9 @@
-**Diagrama de componentes**
+**Diagrama de Clases**
 
-![image](https://github.com/jesushenriquez/misw4204-desarrollo-sw-nube/assets/124113463/cc816424-69ba-44c1-8b17-0f5d1fffe759)
+![image](https://github.com/jesushenriquez/misw4204-desarrollo-sw-nube/assets/124113463/1168c18f-10e7-4da3-8e82-9c3f5c43716e)
+
+**Diagrama Componente-Conector**
+
+![image](https://github.com/jesushenriquez/misw4204-desarrollo-sw-nube/assets/124113463/18494d17-679f-4bc4-8182-a52320c50df4)
+
+
