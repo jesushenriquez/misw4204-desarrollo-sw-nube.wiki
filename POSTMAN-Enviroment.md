@@ -1,7 +1,5 @@
 **API's en Postman**
 
-Para validar el funcionamiento de cada una de las API's le recomendamos validar la documentación que podrá encontrar al abrir el archivo adjunto, de igual manera podrá validar el funcionamiento de cada una a través de HTTP requests.
+Para validar el funcionamiento de cada una de las API's le recomendamos validar la documentación que podrá encontrar al abrir el siguiente [link](https://www.postman.com/blue-crescent-52144/workspace/misw4204-desarrollo-de-sw-en-la-nube/collection/10850197-6efc143a-0114-4017-8150-4830a8cbe3db?action=share&creator=30445933)
 
-Para acceder a la información de click en el enlace 👇🏽
 
-[api-gateway.postman_collection.json](https://github.com/jesushenriquez/misw4204-desarrollo-sw-nube/files/13064627/api-gateway.postman_collection.json)
